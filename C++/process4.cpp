@@ -1,0 +1,64 @@
+/*#include<iostream>
+int main()
+{
+int a=4;
+int b=5;
+int toplam=a+b;
+std:: cout<<"Hello World"<<std::endl;
+std:: cout<<toplam<<std::endl;
+return 0;
+}*/
+/*
+#include<iostream>
+#include<string>
+int main()
+{
+int age=22;
+std::string name="Melisa";
+char class1='A';
+double salary=20000.0000;
+bool verify=true;
+std::string tl=" ₺";
+std:: cout<<"Name :"<<name<<std::endl;
+std:: cout<<"Class :"<<class1<<std::endl;
+std:: cout<<"Salary :"<<salary<<tl<<std::endl;
+std:: cout<<"Age :"<<age<<std::endl;
+std:: cout<<"Verify :"<<verify<<std::endl;
+return 0;
+}*/
+/*
+#include<iostream>
+#include <string>
+int main()
+{
+int age;
+std::string name;
+
+std::cout<<"What's your name? :";
+std::cin >>name;
+
+std::cout<<"How old are you ? :";
+std::cin >> age;
+
+std::cout<<"Result Your Data :"<<"\n"<<name<<"\n"<<age<<std::endl;
+
+}*/
+#include <iostream>
+#include <string>
+int main()
+{
+int x;
+int y;
+std::cout<< "Number 1 :";
+std::cin >> x;
+std::cout<< "Number 2 :";
+std::cin >>y;
+int sum=x+y;
+int mine=x-y;
+int multi=x*y;
+int divide=x/y;
+std::cout << "Top :" << sum<<std::endl;
+std::cout << "Mine :" << mine<<std::endl;
+std::cout << "Multi :" << multi<<std::endl;
+std::cout << "Divide :" << divide<<std::endl;
+}
